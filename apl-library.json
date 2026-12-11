@@ -1,0 +1,20 @@
+{
+  "name": "python_cmr",
+  "package": "python-cmr",
+  "version": "1.0.0",
+  "title": "مكتبة python_cmr للغة APL",
+  "description": "مكتبة cmr للغة APL. كلمات عربية للغة APL تلف حزمة cmr.",
+  "entry": "python_cmr_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "python-cmr"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "python_cmr"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-python_cmr"
+}
